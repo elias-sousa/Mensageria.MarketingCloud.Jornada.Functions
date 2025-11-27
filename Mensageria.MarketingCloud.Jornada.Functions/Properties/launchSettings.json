@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Mensageria.MarketingCloud.Jornada.Functions": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7268",
+      "launchBrowser": false
+    }
+  }
+}

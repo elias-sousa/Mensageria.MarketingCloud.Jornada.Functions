@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mensageria.MarketingCloud.Jornada.Functions", "Mensageria.MarketingCloud.Jornada.Functions\Mensageria.MarketingCloud.Jornada.Functions.csproj", "{71B32BD9-4D54-4A78-B8AB-E6A46A0F56D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mensageria.MarketingCloud.Jornada.Functions.Dominio", "Mensageria.MarketingCloud.Jornada.Functions.Dominio\Mensageria.MarketingCloud.Jornada.Functions.Dominio.csproj", "{519DA364-8273-4736-9CA4-D6DCB48D0613}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mensageria.MarketingCloud.Jornada.Functions.Infra.Integracao", "Mensageria.MarketingCloud.Jornada.Functions.Infra.Integracao\Mensageria.MarketingCloud.Jornada.Functions.Infra.Integracao.csproj", "{7E32D868-8D68-47B4-AD3F-22793F90FCD3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mensageria.MarketingCloud.Jornada.Functions.Servicos", "Mensageria.MarketingCloud.Jornada.Functions.Servicos\Mensageria.MarketingCloud.Jornada.Functions.Servicos.csproj", "{B3F3E890-ABEA-420C-A28F-D69C43355EBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mensageria.MarketingCloud.Jornada.Functions.Testes", "Mensageria.MarketingCloud.Jornada.Functions.Testes\Mensageria.MarketingCloud.Jornada.Functions.Testes.csproj", "{16658CA1-F9CF-451E-BE03-963A9EE10167}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71B32BD9-4D54-4A78-B8AB-E6A46A0F56D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71B32BD9-4D54-4A78-B8AB-E6A46A0F56D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71B32BD9-4D54-4A78-B8AB-E6A46A0F56D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71B32BD9-4D54-4A78-B8AB-E6A46A0F56D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{519DA364-8273-4736-9CA4-D6DCB48D0613}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{519DA364-8273-4736-9CA4-D6DCB48D0613}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{519DA364-8273-4736-9CA4-D6DCB48D0613}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{519DA364-8273-4736-9CA4-D6DCB48D0613}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E32D868-8D68-47B4-AD3F-22793F90FCD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E32D868-8D68-47B4-AD3F-22793F90FCD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E32D868-8D68-47B4-AD3F-22793F90FCD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E32D868-8D68-47B4-AD3F-22793F90FCD3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3F3E890-ABEA-420C-A28F-D69C43355EBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3F3E890-ABEA-420C-A28F-D69C43355EBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3F3E890-ABEA-420C-A28F-D69C43355EBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3F3E890-ABEA-420C-A28F-D69C43355EBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16658CA1-F9CF-451E-BE03-963A9EE10167}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16658CA1-F9CF-451E-BE03-963A9EE10167}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16658CA1-F9CF-451E-BE03-963A9EE10167}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16658CA1-F9CF-451E-BE03-963A9EE10167}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {726893AF-1B9F-4C3B-BD54-F4982203A51C}
+	EndGlobalSection
+EndGlobal
