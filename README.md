@@ -1,0 +1,3 @@
+Este projeto tem como objetivo viabilizar o início de qualquer jornada no Marketing Cloud, automatizando todo o processo desde a recepção dos dados até a ativação da jornada. A lógica consiste em identificar, a partir dos dados recebidos, o caminho e a chave correspondente ao Entry Event da jornada. Com isso, o sistema preenche automaticamente os campos necessários, constrói o modelo de dados e aciona o fluxo da jornada por meio do API Event.
+
+A solução foi desenvolvida utilizando .NET 8 e mensageria com Service Bus, seguindo princípios de DDD, SOLID e Clean Code, garantindo uma arquitetura robusta, escalável e de fácil manutenção.
